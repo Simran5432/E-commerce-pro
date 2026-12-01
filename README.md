@@ -122,7 +122,11 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-The application will open in your web browser.
+## 🌐 Live Demo
+
+Explore the ShopSense application here:
+
+🔗 **[Visit ShopSense](https://e-commerceprediction.streamlit.app/)**
 
 ## 🔮 Future Scope
 
